@@ -1,942 +1,986 @@
 {
- "schema": 2,
- "modelName": "妲己 Daji · 雪原戰士",
- "version": "1.0.0",
- "canvasWidth": 1220,
- "canvasHeight": 1850,
- "headPivot": [
-  485,
-  360
- ],
- "neckPivot": [
-  485,
-  445
- ],
- "eyeLCenter": [
-  525,
-  286
- ],
- "eyeRCenter": [
-  445,
-  286
- ],
- "mouthCenter": [
-  485,
-  390
- ],
- "bust": false,
- "faceTurn": {
-  "chinHeight": 0.98
- },
- "parts": [
-  {
-   "id": "back_hair",
-   "name": "back_hair",
-   "nameZh": "後髮",
-   "group": "hair",
-   "zIndex": 0,
-   "pivot": [
-    485.0,
-    180.0
-   ],
-   "meshCols": 16,
-   "meshRows": 14,
-   "src": "./characters/daji/parts/back_hair.png",
-   "bounds": {
-    "x": 88,
-    "y": 0,
-    "w": 643,
-    "h": 452
-   },
-   "visible": true,
-   "opacity": 1
+  "schema": 2,
+  "modelName": "妲己 Daji · 雪原戰士",
+  "version": "1.1.0",
+  "canvasWidth": 1220,
+  "canvasHeight": 1850,
+  "headPivot": [
+    485,
+    360
+  ],
+  "neckPivot": [
+    485,
+    445
+  ],
+  "eyeLCenter": [
+    525,
+    286
+  ],
+  "eyeRCenter": [
+    445,
+    286
+  ],
+  "mouthCenter": [
+    485,
+    390
+  ],
+  "bust": false,
+  "faceTurn": {
+    "chinHeight": 0.98
   },
-  {
-   "id": "leg_R",
-   "name": "leg_R",
-   "nameZh": "右腿戰靴",
-   "group": "body",
-   "zIndex": 1,
-   "pivot": [
-    420.0,
-    1080.0
-   ],
-   "meshCols": 8,
-   "meshRows": 16,
-   "src": "./characters/daji/parts/leg_R.png",
-   "bounds": {
-    "x": 283,
-    "y": 1143,
-    "w": 245,
-    "h": 597
-   },
-   "visible": true,
-   "opacity": 1
-  },
-  {
-   "id": "leg_L",
-   "name": "leg_L",
-   "nameZh": "左腿戰靴",
-   "group": "body",
-   "zIndex": 2,
-   "pivot": [
-    620.0,
-    1080.0
-   ],
-   "meshCols": 8,
-   "meshRows": 16,
-   "src": "./characters/daji/parts/leg_L.png",
-   "bounds": {
-    "x": 512,
-    "y": 1143,
-    "w": 265,
-    "h": 633
-   },
-   "visible": true,
-   "opacity": 1
-  },
-  {
-   "id": "body_inner",
-   "name": "body_inner",
-   "nameZh": "素體內衫",
-   "group": "body",
-   "zIndex": 3,
-   "pivot": [
-    485.0,
-    470.0
-   ],
-   "meshCols": 16,
-   "meshRows": 30,
-   "src": "./characters/daji/parts/body_inner.png",
-   "bounds": {
-    "x": 191,
-    "y": 371,
-    "w": 550,
-    "h": 753
-   },
-   "visible": true,
-   "opacity": 1
-  },
-  {
-   "id": "neck_shadow",
-   "name": "neck_shadow",
-   "nameZh": "頸影",
-   "group": "body",
-   "zIndex": 4,
-   "pivot": [
-    485.0,
-    430.0
-   ],
-   "meshCols": 10,
-   "meshRows": 6,
-   "src": "./characters/daji/parts/neck_shadow.png",
-   "bounds": {
-    "x": 432,
-    "y": 371,
-    "w": 101,
-    "h": 99
-   },
-   "visible": true,
-   "opacity": 1,
-   "clipBy": "body_inner"
-  },
-  {
-   "id": "ear_R",
-   "name": "ear_R",
-   "nameZh": "右耳",
-   "group": "head",
-   "zIndex": 5,
-   "pivot": [
-    395.0,
-    300.0
-   ],
-   "meshCols": 4,
-   "meshRows": 4,
-   "src": "./characters/daji/parts/ear_R.png",
-   "bounds": {
-    "x": 366,
-    "y": 261,
-    "w": 56,
-    "h": 77
-   },
-   "visible": true,
-   "opacity": 1
-  },
-  {
-   "id": "ear_L",
-   "name": "ear_L",
-   "nameZh": "左耳",
-   "group": "head",
-   "zIndex": 6,
-   "pivot": [
-    575.0,
-    300.0
-   ],
-   "meshCols": 4,
-   "meshRows": 4,
-   "src": "./characters/daji/parts/ear_L.png",
-   "bounds": {
-    "x": 548,
-    "y": 261,
-    "w": 56,
-    "h": 77
-   },
-   "visible": true,
-   "opacity": 1
-  },
-  {
-   "id": "face_base",
-   "name": "face_base",
-   "nameZh": "臉底",
-   "group": "face",
-   "zIndex": 7,
-   "pivot": [
-    485.0,
-    320.0
-   ],
-   "meshCols": 14,
-   "meshRows": 14,
-   "src": "./characters/daji/parts/face_base.png",
-   "bounds": {
-    "x": 355,
-    "y": 178,
-    "w": 249,
-    "h": 292
-   },
-   "visible": true,
-   "opacity": 1
-  },
-  {
-   "id": "nose",
-   "name": "nose",
-   "nameZh": "鼻",
-   "group": "face",
-   "zIndex": 8,
-   "pivot": [
-    485.0,
-    340.0
-   ],
-   "meshCols": 4,
-   "meshRows": 6,
-   "src": "./characters/daji/parts/nose.png",
-   "bounds": {
-    "x": 415,
-    "y": 296,
-    "w": 104,
-    "h": 77
-   },
-   "visible": true,
-   "opacity": 1
-  },
-  {
-   "id": "eye_R_sclera",
-   "name": "eye_R_sclera",
-   "nameZh": "右眼白",
-   "group": "face",
-   "zIndex": 9,
-   "pivot": [
-    445.0,
-    286.0
-   ],
-   "meshCols": 6,
-   "meshRows": 4,
-   "src": "./characters/daji/parts/eye_R_sclera.png",
-   "bounds": {
-    "x": 396,
-    "y": 253,
-    "w": 79,
-    "h": 67
-   },
-   "visible": true,
-   "opacity": 1
-  },
-  {
-   "id": "eye_R_iris",
-   "name": "eye_R_iris",
-   "nameZh": "右虹膜",
-   "group": "face",
-   "zIndex": 10,
-   "pivot": [
-    445.0,
-    286.0
-   ],
-   "meshCols": 6,
-   "meshRows": 4,
-   "src": "./characters/daji/parts/eye_R_iris.png",
-   "bounds": {
-    "x": 396,
-    "y": 254,
-    "w": 79,
-    "h": 66
-   },
-   "visible": true,
-   "opacity": 1,
-   "clipBy": "eye_R_sclera"
-  },
-  {
-   "id": "eye_R_highlight_main",
-   "name": "eye_R_highlight_main",
-   "nameZh": "右眼高光",
-   "group": "face",
-   "zIndex": 11,
-   "pivot": [
-    445.0,
-    286.0
-   ],
-   "meshCols": 6,
-   "meshRows": 4,
-   "src": "./characters/daji/parts/eye_R_highlight_main.png",
-   "bounds": {
-    "x": 396,
-    "y": 253,
-    "w": 86,
-    "h": 67
-   },
-   "visible": true,
-   "opacity": 1,
-   "clipBy": "eye_R_sclera"
-  },
-  {
-   "id": "eye_R_lashes_upper",
-   "name": "eye_R_lashes_upper",
-   "nameZh": "右睫毛",
-   "group": "face",
-   "zIndex": 12,
-   "pivot": [
-    445.0,
-    286.0
-   ],
-   "meshCols": 8,
-   "meshRows": 4,
-   "src": "./characters/daji/parts/eye_R_lashes_upper.png",
-   "bounds": {
-    "x": 396,
-    "y": 253,
-    "w": 74,
-    "h": 67
-   },
-   "visible": true,
-   "opacity": 1
-  },
-  {
-   "id": "eye_R_closed",
-   "name": "eye_R_closed",
-   "nameZh": "右閉眼線",
-   "group": "face",
-   "zIndex": 13,
-   "pivot": [
-    445.0,
-    286.0
-   ],
-   "meshCols": 8,
-   "meshRows": 3,
-   "src": "./characters/daji/parts/eye_R_closed.png",
-   "bounds": {
-    "x": 396,
-    "y": 268,
-    "w": 73,
-    "h": 28
-   },
-   "visible": true,
-   "opacity": 1
-  },
-  {
-   "id": "eye_L_sclera",
-   "name": "eye_L_sclera",
-   "nameZh": "左眼白",
-   "group": "face",
-   "zIndex": 14,
-   "pivot": [
-    525.0,
-    286.0
-   ],
-   "meshCols": 6,
-   "meshRows": 4,
-   "src": "./characters/daji/parts/eye_L_sclera.png",
-   "bounds": {
-    "x": 489,
-    "y": 253,
-    "w": 86,
-    "h": 66
-   },
-   "visible": true,
-   "opacity": 1
-  },
-  {
-   "id": "eye_L_iris",
-   "name": "eye_L_iris",
-   "nameZh": "左虹膜",
-   "group": "face",
-   "zIndex": 15,
-   "pivot": [
-    525.0,
-    286.0
-   ],
-   "meshCols": 6,
-   "meshRows": 4,
-   "src": "./characters/daji/parts/eye_L_iris.png",
-   "bounds": {
-    "x": 489,
-    "y": 253,
-    "w": 86,
-    "h": 67
-   },
-   "visible": true,
-   "opacity": 1,
-   "clipBy": "eye_L_sclera"
-  },
-  {
-   "id": "eye_L_highlight_main",
-   "name": "eye_L_highlight_main",
-   "nameZh": "左眼高光",
-   "group": "face",
-   "zIndex": 16,
-   "pivot": [
-    525.0,
-    286.0
-   ],
-   "meshCols": 6,
-   "meshRows": 4,
-   "src": "./characters/daji/parts/eye_L_highlight_main.png",
-   "bounds": {
-    "x": 489,
-    "y": 253,
-    "w": 86,
-    "h": 67
-   },
-   "visible": true,
-   "opacity": 1,
-   "clipBy": "eye_L_sclera"
-  },
-  {
-   "id": "eye_L_lashes_upper",
-   "name": "eye_L_lashes_upper",
-   "nameZh": "左睫毛",
-   "group": "face",
-   "zIndex": 17,
-   "pivot": [
-    525.0,
-    286.0
-   ],
-   "meshCols": 8,
-   "meshRows": 4,
-   "src": "./characters/daji/parts/eye_L_lashes_upper.png",
-   "bounds": {
-    "x": 489,
-    "y": 253,
-    "w": 86,
-    "h": 67
-   },
-   "visible": true,
-   "opacity": 1
-  },
-  {
-   "id": "eye_L_closed",
-   "name": "eye_L_closed",
-   "nameZh": "左閉眼線",
-   "group": "face",
-   "zIndex": 18,
-   "pivot": [
-    525.0,
-    286.0
-   ],
-   "meshCols": 8,
-   "meshRows": 3,
-   "src": "./characters/daji/parts/eye_L_closed.png",
-   "bounds": {
-    "x": 493,
-    "y": 266,
-    "w": 82,
-    "h": 29
-   },
-   "visible": true,
-   "opacity": 1
-  },
-  {
-   "id": "mouth_cavity",
-   "name": "mouth_cavity",
-   "nameZh": "口腔",
-   "group": "face",
-   "zIndex": 19,
-   "pivot": [
-    485.0,
-    390.0
-   ],
-   "meshCols": 6,
-   "meshRows": 4,
-   "src": "./characters/daji/parts/mouth_cavity.png",
-   "bounds": {
-    "x": 451,
-    "y": 367,
-    "w": 69,
-    "h": 49
-   },
-   "visible": true,
-   "opacity": 1
-  },
-  {
-   "id": "mouth_closed",
-   "name": "mouth_closed",
-   "nameZh": "嘴",
-   "group": "face",
-   "zIndex": 20,
-   "pivot": [
-    485.0,
-    390.0
-   ],
-   "meshCols": 6,
-   "meshRows": 5,
-   "src": "./characters/daji/parts/mouth_closed.png",
-   "bounds": {
-    "x": 394,
-    "y": 348,
-    "w": 126,
-    "h": 77
-   },
-   "visible": true,
-   "opacity": 1
-  },
-  {
-   "id": "brow_R",
-   "name": "brow_R",
-   "nameZh": "右眉",
-   "group": "face",
-   "zIndex": 21,
-   "pivot": [
-    445.0,
-    258.0
-   ],
-   "meshCols": 8,
-   "meshRows": 3,
-   "src": "./characters/daji/parts/brow_R.png",
-   "bounds": {
-    "x": 403,
-    "y": 236,
-    "w": 32,
-    "h": 44
-   },
-   "visible": true,
-   "opacity": 1
-  },
-  {
-   "id": "brow_L",
-   "name": "brow_L",
-   "nameZh": "左眉",
-   "group": "face",
-   "zIndex": 22,
-   "pivot": [
-    525.0,
-    258.0
-   ],
-   "meshCols": 8,
-   "meshRows": 3,
-   "src": "./characters/daji/parts/brow_L.png",
-   "bounds": {
-    "x": 532,
-    "y": 236,
-    "w": 36,
-    "h": 44
-   },
-   "visible": true,
-   "opacity": 1
-  },
-  {
-   "id": "spear_shaft",
-   "name": "spear_shaft",
-   "nameZh": "長槍",
-   "group": "accessory",
-   "zIndex": 23,
-   "pivot": [
-    920.0,
-    790.0
-   ],
-   "meshCols": 6,
-   "meshRows": 24,
-   "src": "./characters/daji/parts/spear_shaft.png",
-   "bounds": {
-    "x": 785,
-    "y": 49,
-    "w": 412,
-    "h": 1528
-   },
-   "visible": true,
-   "opacity": 1,
-   "attach": "hand_L"
-  },
-  {
-   "id": "ribbon_spear_tassel",
-   "name": "ribbon_spear_tassel",
-   "nameZh": "槍穗",
-   "group": "accessory",
-   "zIndex": 24,
-   "pivot": [
-    1050.0,
-    500.0
-   ],
-   "meshCols": 6,
-   "meshRows": 14,
-   "src": "./characters/daji/parts/ribbon_spear_tassel.png",
-   "bounds": {
-    "x": 982,
-    "y": 469,
-    "w": 180,
-    "h": 577
-   },
-   "visible": true,
-   "opacity": 1,
-   "attach": "hand_L"
-  },
-  {
-   "id": "jacket_torso",
-   "name": "jacket_torso",
-   "nameZh": "毛皮大衣",
-   "group": "body",
-   "zIndex": 25,
-   "pivot": [
-    485.0,
-    560.0
-   ],
-   "meshCols": 16,
-   "meshRows": 20,
-   "src": "./characters/daji/parts/jacket_torso.png",
-   "bounds": {
-    "x": 4,
-    "y": 491,
-    "w": 906,
-    "h": 701
-   },
-   "visible": true,
-   "opacity": 1
-  },
-  {
-   "id": "arm_R",
-   "name": "arm_R",
-   "nameZh": "右袖",
-   "group": "body",
-   "zIndex": 26,
-   "pivot": [
-    300.0,
-    650.0
-   ],
-   "meshCols": 10,
-   "meshRows": 14,
-   "src": "./characters/daji/parts/arm_R.png",
-   "bounds": {
-    "x": 0,
-    "y": 711,
-    "w": 340,
-    "h": 481
-   },
-   "visible": true,
-   "opacity": 1
-  },
-  {
-   "id": "arm_L",
-   "name": "arm_L",
-   "nameZh": "左袖與握槍手",
-   "group": "body",
-   "zIndex": 27,
-   "pivot": [
-    760.0,
-    650.0
-   ],
-   "meshCols": 10,
-   "meshRows": 14,
-   "src": "./characters/daji/parts/arm_L.png",
-   "bounds": {
-    "x": 691,
-    "y": 692,
-    "w": 315,
-    "h": 304
-   },
-   "visible": true,
-   "opacity": 1
-  },
-  {
-   "id": "skirt_waist_armor",
-   "name": "skirt_waist_armor",
-   "nameZh": "腰甲",
-   "group": "body",
-   "zIndex": 28,
-   "pivot": [
-    520.0,
-    850.0
-   ],
-   "meshCols": 14,
-   "meshRows": 10,
-   "src": "./characters/daji/parts/skirt_waist_armor.png",
-   "bounds": {
-    "x": 271,
-    "y": 791,
-    "w": 499,
-    "h": 401
-   },
-   "visible": true,
-   "opacity": 1
-  },
-  {
-   "id": "shoulder_lace_pauldron_R",
-   "name": "shoulder_lace_pauldron_R",
-   "nameZh": "右肩甲",
-   "group": "body",
-   "zIndex": 29,
-   "pivot": [
-    280.0,
-    560.0
-   ],
-   "meshCols": 10,
-   "meshRows": 10,
-   "src": "./characters/daji/parts/shoulder_lace_pauldron_R.png",
-   "bounds": {
-    "x": 117,
-    "y": 531,
-    "w": 253,
-    "h": 229
-   },
-   "visible": true,
-   "opacity": 1
-  },
-  {
-   "id": "shoulder_lace_pauldron_L",
-   "name": "shoulder_lace_pauldron_L",
-   "nameZh": "左肩甲",
-   "group": "body",
-   "zIndex": 30,
-   "pivot": [
-    740.0,
-    560.0
-   ],
-   "meshCols": 10,
-   "meshRows": 10,
-   "src": "./characters/daji/parts/shoulder_lace_pauldron_L.png",
-   "bounds": {
-    "x": 591,
-    "y": 466,
-    "w": 299,
-    "h": 304
-   },
-   "visible": true,
-   "opacity": 1
-  },
-  {
-   "id": "collar_fur",
-   "name": "collar_fur",
-   "nameZh": "毛領",
-   "group": "body",
-   "zIndex": 31,
-   "pivot": [
-    485.0,
-    520.0
-   ],
-   "meshCols": 14,
-   "meshRows": 10,
-   "src": "./characters/daji/parts/collar_fur.png",
-   "bounds": {
-    "x": 170,
-    "y": 368,
-    "w": 640,
-    "h": 302
-   },
-   "visible": true,
-   "opacity": 1
-  },
-  {
-   "id": "collar_scarf",
-   "name": "collar_scarf",
-   "nameZh": "圍巾",
-   "group": "body",
-   "zIndex": 32,
-   "pivot": [
-    485.0,
-    500.0
-   ],
-   "meshCols": 12,
-   "meshRows": 8,
-   "src": "./characters/daji/parts/collar_scarf.png",
-   "bounds": {
-    "x": 291,
-    "y": 411,
-    "w": 309,
-    "h": 189
-   },
-   "visible": true,
-   "opacity": 1
-  },
-  {
-   "id": "strap_chest",
-   "name": "strap_chest",
-   "nameZh": "胸前斜帶",
-   "group": "accessory",
-   "zIndex": 33,
-   "pivot": [
-    450.0,
-    600.0
-   ],
-   "meshCols": 10,
-   "meshRows": 14,
-   "src": "./characters/daji/parts/strap_chest.png",
-   "bounds": {
-    "x": 231,
-    "y": 531,
-    "w": 419,
-    "h": 339
-   },
-   "visible": true,
-   "opacity": 1
-  },
-  {
-   "id": "ribbon_pendant_chain",
-   "name": "ribbon_pendant_chain",
-   "nameZh": "玉墜鏈",
-   "group": "accessory",
-   "zIndex": 34,
-   "pivot": [
-    450.0,
-    540.0
-   ],
-   "meshCols": 8,
-   "meshRows": 8,
-   "src": "./characters/daji/parts/ribbon_pendant_chain.png",
-   "bounds": {
-    "x": 351,
-    "y": 511,
-    "w": 179,
-    "h": 119
-   },
-   "visible": true,
-   "opacity": 1
-  },
-  {
-   "id": "brooch_jade",
-   "name": "brooch_jade",
-   "nameZh": "琥珀玉墜",
-   "group": "accessory",
-   "zIndex": 35,
-   "pivot": [
-    450.0,
-    600.0
-   ],
-   "meshCols": 8,
-   "meshRows": 10,
-   "src": "./characters/daji/parts/brooch_jade.png",
-   "bounds": {
-    "x": 381,
-    "y": 571,
-    "w": 139,
-    "h": 169
-   },
-   "visible": true,
-   "opacity": 1
-  },
-  {
-   "id": "hair_side_R",
-   "name": "hair_side_R",
-   "nameZh": "右側髮",
-   "group": "hair",
-   "zIndex": 36,
-   "pivot": [
-    300.0,
-    260.0
-   ],
-   "meshCols": 10,
-   "meshRows": 14,
-   "src": "./characters/daji/parts/hair_side_R.png",
-   "bounds": {
-    "x": 116,
-    "y": 196,
-    "w": 244,
-    "h": 261
-   },
-   "visible": true,
-   "opacity": 1
-  },
-  {
-   "id": "hair_side_L",
-   "name": "hair_side_L",
-   "nameZh": "左側髮",
-   "group": "hair",
-   "zIndex": 37,
-   "pivot": [
-    650.0,
-    260.0
-   ],
-   "meshCols": 10,
-   "meshRows": 14,
-   "src": "./characters/daji/parts/hair_side_L.png",
-   "bounds": {
-    "x": 556,
-    "y": 196,
-    "w": 234,
-    "h": 261
-   },
-   "visible": true,
-   "opacity": 1
-  },
-  {
-   "id": "hair_bangs",
-   "name": "hair_bangs",
-   "nameZh": "瀏海",
-   "group": "hair",
-   "zIndex": 38,
-   "pivot": [
-    485.0,
-    180.0
-   ],
-   "meshCols": 14,
-   "meshRows": 10,
-   "src": "./characters/daji/parts/hair_bangs.png",
-   "bounds": {
-    "x": 271,
-    "y": 112,
-    "w": 379,
-    "h": 198
-   },
-   "visible": true,
-   "opacity": 1
-  },
-  {
-   "id": "ahoge",
-   "name": "ahoge",
-   "nameZh": "髮髻",
-   "group": "hair",
-   "zIndex": 39,
-   "pivot": [
-    485.0,
-    120.0
-   ],
-   "meshCols": 10,
-   "meshRows": 8,
-   "src": "./characters/daji/parts/ahoge.png",
-   "bounds": {
-    "x": 298,
-    "y": 0,
-    "w": 327,
-    "h": 205
-   },
-   "visible": true,
-   "opacity": 1
-  },
-  {
-   "id": "headdress_ornament",
-   "name": "headdress_ornament",
-   "nameZh": "額飾",
-   "group": "head",
-   "zIndex": 40,
-   "pivot": [
-    485.0,
-    220.0
-   ],
-   "meshCols": 8,
-   "meshRows": 6,
-   "src": "./characters/daji/parts/headdress_ornament.png",
-   "bounds": {
-    "x": 386,
-    "y": 179,
-    "w": 159,
-    "h": 86
-   },
-   "visible": true,
-   "opacity": 1
-  }
- ]
+  "parts": [
+    {
+      "id": "back_hair",
+      "name": "back_hair",
+      "nameZh": "後髮",
+      "group": "hair",
+      "zIndex": 0,
+      "pivot": [
+        485.0,
+        180.0
+      ],
+      "meshCols": 16,
+      "meshRows": 14,
+      "src": "./characters/daji/parts/back_hair.png",
+      "bounds": {
+        "x": 88,
+        "y": 0,
+        "w": 643,
+        "h": 452
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "leg_R",
+      "name": "leg_R",
+      "nameZh": "右腿戰靴",
+      "group": "body",
+      "zIndex": 1,
+      "pivot": [
+        420.0,
+        1080.0
+      ],
+      "meshCols": 8,
+      "meshRows": 16,
+      "src": "./characters/daji/parts/leg_R.png",
+      "bounds": {
+        "x": 40,
+        "y": 893,
+        "w": 488,
+        "h": 850
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "leg_L",
+      "name": "leg_L",
+      "nameZh": "左腿戰靴",
+      "group": "body",
+      "zIndex": 2,
+      "pivot": [
+        620.0,
+        1080.0
+      ],
+      "meshCols": 8,
+      "meshRows": 16,
+      "src": "./characters/daji/parts/leg_L.png",
+      "bounds": {
+        "x": 512,
+        "y": 893,
+        "w": 376,
+        "h": 886
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "body_inner",
+      "name": "body_inner",
+      "nameZh": "素體內衫",
+      "group": "body",
+      "zIndex": 3,
+      "pivot": [
+        485.0,
+        470.0
+      ],
+      "meshCols": 16,
+      "meshRows": 30,
+      "src": "./characters/daji/parts/body_inner.png",
+      "bounds": {
+        "x": 191,
+        "y": 371,
+        "w": 550,
+        "h": 753
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "neck_shadow",
+      "name": "neck_shadow",
+      "nameZh": "頸影",
+      "group": "body",
+      "zIndex": 4,
+      "pivot": [
+        485.0,
+        430.0
+      ],
+      "meshCols": 10,
+      "meshRows": 6,
+      "src": "./characters/daji/parts/neck_shadow.png",
+      "bounds": {
+        "x": 432,
+        "y": 371,
+        "w": 101,
+        "h": 99
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "body_inner"
+    },
+    {
+      "id": "ear_R",
+      "name": "ear_R",
+      "nameZh": "右耳",
+      "group": "head",
+      "zIndex": 5,
+      "pivot": [
+        395.0,
+        300.0
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/daji/parts/ear_R.png",
+      "bounds": {
+        "x": 366,
+        "y": 261,
+        "w": 56,
+        "h": 77
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "ear_L",
+      "name": "ear_L",
+      "nameZh": "左耳",
+      "group": "head",
+      "zIndex": 6,
+      "pivot": [
+        575.0,
+        300.0
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/daji/parts/ear_L.png",
+      "bounds": {
+        "x": 548,
+        "y": 261,
+        "w": 56,
+        "h": 77
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "face_base",
+      "name": "face_base",
+      "nameZh": "臉底",
+      "group": "face",
+      "zIndex": 7,
+      "pivot": [
+        485.0,
+        320.0
+      ],
+      "meshCols": 14,
+      "meshRows": 14,
+      "src": "./characters/daji/parts/face_base.png",
+      "bounds": {
+        "x": 355,
+        "y": 178,
+        "w": 249,
+        "h": 292
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "blush",
+      "name": "Blush",
+      "nameZh": "Blush",
+      "group": "face",
+      "zIndex": 8,
+      "pivot": [
+        485,
+        337
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/daji/parts/blush.png",
+      "bounds": {
+        "x": 363,
+        "y": 294,
+        "w": 245,
+        "h": 87
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "nose",
+      "name": "nose",
+      "nameZh": "鼻",
+      "group": "face",
+      "zIndex": 9,
+      "pivot": [
+        485.0,
+        340.0
+      ],
+      "meshCols": 4,
+      "meshRows": 6,
+      "src": "./characters/daji/parts/nose.png",
+      "bounds": {
+        "x": 415,
+        "y": 296,
+        "w": 104,
+        "h": 77
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_R_sclera",
+      "name": "eye_R_sclera",
+      "nameZh": "右眼白",
+      "group": "face",
+      "zIndex": 10,
+      "pivot": [
+        445.0,
+        286.0
+      ],
+      "meshCols": 6,
+      "meshRows": 4,
+      "src": "./characters/daji/parts/eye_R_sclera.png",
+      "bounds": {
+        "x": 396,
+        "y": 253,
+        "w": 79,
+        "h": 67
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_R_iris",
+      "name": "eye_R_iris",
+      "nameZh": "右虹膜",
+      "group": "face",
+      "zIndex": 11,
+      "pivot": [
+        445.0,
+        286.0
+      ],
+      "meshCols": 6,
+      "meshRows": 4,
+      "src": "./characters/daji/parts/eye_R_iris.png",
+      "bounds": {
+        "x": 396,
+        "y": 254,
+        "w": 79,
+        "h": 66
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_R_sclera"
+    },
+    {
+      "id": "eye_R_highlight_main",
+      "name": "eye_R_highlight_main",
+      "nameZh": "右眼高光",
+      "group": "face",
+      "zIndex": 12,
+      "pivot": [
+        445.0,
+        286.0
+      ],
+      "meshCols": 6,
+      "meshRows": 4,
+      "src": "./characters/daji/parts/eye_R_highlight_main.png",
+      "bounds": {
+        "x": 396,
+        "y": 253,
+        "w": 86,
+        "h": 67
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_R_sclera"
+    },
+    {
+      "id": "eye_R_lashes_upper",
+      "name": "eye_R_lashes_upper",
+      "nameZh": "右睫毛",
+      "group": "face",
+      "zIndex": 13,
+      "pivot": [
+        445.0,
+        286.0
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/daji/parts/eye_R_lashes_upper.png",
+      "bounds": {
+        "x": 396,
+        "y": 253,
+        "w": 74,
+        "h": 67
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_R_closed",
+      "name": "eye_R_closed",
+      "nameZh": "右閉眼線",
+      "group": "face",
+      "zIndex": 14,
+      "pivot": [
+        445.0,
+        286.0
+      ],
+      "meshCols": 8,
+      "meshRows": 3,
+      "src": "./characters/daji/parts/eye_R_closed.png",
+      "bounds": {
+        "x": 396,
+        "y": 268,
+        "w": 73,
+        "h": 28
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_L_sclera",
+      "name": "eye_L_sclera",
+      "nameZh": "左眼白",
+      "group": "face",
+      "zIndex": 15,
+      "pivot": [
+        525.0,
+        286.0
+      ],
+      "meshCols": 6,
+      "meshRows": 4,
+      "src": "./characters/daji/parts/eye_L_sclera.png",
+      "bounds": {
+        "x": 489,
+        "y": 253,
+        "w": 86,
+        "h": 66
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_L_iris",
+      "name": "eye_L_iris",
+      "nameZh": "左虹膜",
+      "group": "face",
+      "zIndex": 16,
+      "pivot": [
+        525.0,
+        286.0
+      ],
+      "meshCols": 6,
+      "meshRows": 4,
+      "src": "./characters/daji/parts/eye_L_iris.png",
+      "bounds": {
+        "x": 489,
+        "y": 253,
+        "w": 86,
+        "h": 67
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_L_sclera"
+    },
+    {
+      "id": "eye_L_highlight_main",
+      "name": "eye_L_highlight_main",
+      "nameZh": "左眼高光",
+      "group": "face",
+      "zIndex": 17,
+      "pivot": [
+        525.0,
+        286.0
+      ],
+      "meshCols": 6,
+      "meshRows": 4,
+      "src": "./characters/daji/parts/eye_L_highlight_main.png",
+      "bounds": {
+        "x": 489,
+        "y": 253,
+        "w": 86,
+        "h": 67
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_L_sclera"
+    },
+    {
+      "id": "eye_L_lashes_upper",
+      "name": "eye_L_lashes_upper",
+      "nameZh": "左睫毛",
+      "group": "face",
+      "zIndex": 18,
+      "pivot": [
+        525.0,
+        286.0
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/daji/parts/eye_L_lashes_upper.png",
+      "bounds": {
+        "x": 489,
+        "y": 253,
+        "w": 86,
+        "h": 67
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_L_closed",
+      "name": "eye_L_closed",
+      "nameZh": "左閉眼線",
+      "group": "face",
+      "zIndex": 19,
+      "pivot": [
+        525.0,
+        286.0
+      ],
+      "meshCols": 8,
+      "meshRows": 3,
+      "src": "./characters/daji/parts/eye_L_closed.png",
+      "bounds": {
+        "x": 493,
+        "y": 266,
+        "w": 82,
+        "h": 29
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "mouth_cavity",
+      "name": "mouth_cavity",
+      "nameZh": "口腔",
+      "group": "face",
+      "zIndex": 20,
+      "pivot": [
+        485.0,
+        390.0
+      ],
+      "meshCols": 6,
+      "meshRows": 4,
+      "src": "./characters/daji/parts/mouth_cavity.png",
+      "bounds": {
+        "x": 458,
+        "y": 364,
+        "w": 55,
+        "h": 40
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "mouth_closed",
+      "name": "mouth_closed",
+      "nameZh": "嘴",
+      "group": "face",
+      "zIndex": 21,
+      "pivot": [
+        485.0,
+        390.0
+      ],
+      "meshCols": 6,
+      "meshRows": 5,
+      "src": "./characters/daji/parts/mouth_closed.png",
+      "bounds": {
+        "x": 394,
+        "y": 348,
+        "w": 126,
+        "h": 77
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "brow_R",
+      "name": "brow_R",
+      "nameZh": "右眉",
+      "group": "face",
+      "zIndex": 22,
+      "pivot": [
+        445.0,
+        258.0
+      ],
+      "meshCols": 8,
+      "meshRows": 3,
+      "src": "./characters/daji/parts/brow_R.png",
+      "bounds": {
+        "x": 403,
+        "y": 236,
+        "w": 32,
+        "h": 44
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "brow_L",
+      "name": "brow_L",
+      "nameZh": "左眉",
+      "group": "face",
+      "zIndex": 23,
+      "pivot": [
+        525.0,
+        258.0
+      ],
+      "meshCols": 8,
+      "meshRows": 3,
+      "src": "./characters/daji/parts/brow_L.png",
+      "bounds": {
+        "x": 532,
+        "y": 236,
+        "w": 36,
+        "h": 44
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "spear_shaft",
+      "name": "spear_shaft",
+      "nameZh": "長槍",
+      "group": "accessory",
+      "zIndex": 24,
+      "pivot": [
+        920.0,
+        790.0
+      ],
+      "meshCols": 6,
+      "meshRows": 24,
+      "src": "./characters/daji/parts/spear_shaft.png",
+      "bounds": {
+        "x": 785,
+        "y": 49,
+        "w": 412,
+        "h": 1528
+      },
+      "visible": true,
+      "opacity": 1,
+      "attach": "hand_L"
+    },
+    {
+      "id": "ribbon_spear_tassel",
+      "name": "ribbon_spear_tassel",
+      "nameZh": "槍穗",
+      "group": "accessory",
+      "zIndex": 25,
+      "pivot": [
+        1050.0,
+        500.0
+      ],
+      "meshCols": 6,
+      "meshRows": 14,
+      "src": "./characters/daji/parts/ribbon_spear_tassel.png",
+      "bounds": {
+        "x": 982,
+        "y": 469,
+        "w": 180,
+        "h": 577
+      },
+      "visible": true,
+      "opacity": 1,
+      "attach": "hand_L"
+    },
+    {
+      "id": "jacket_torso",
+      "name": "jacket_torso",
+      "nameZh": "毛皮大衣",
+      "group": "body",
+      "zIndex": 26,
+      "pivot": [
+        485.0,
+        560.0
+      ],
+      "meshCols": 16,
+      "meshRows": 20,
+      "src": "./characters/daji/parts/jacket_torso.png",
+      "bounds": {
+        "x": 4,
+        "y": 491,
+        "w": 906,
+        "h": 701
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "arm_R",
+      "name": "arm_R",
+      "nameZh": "右袖",
+      "group": "body",
+      "zIndex": 27,
+      "pivot": [
+        300.0,
+        650.0
+      ],
+      "meshCols": 10,
+      "meshRows": 14,
+      "src": "./characters/daji/parts/arm_R.png",
+      "bounds": {
+        "x": 0,
+        "y": 711,
+        "w": 340,
+        "h": 481
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "arm_L",
+      "name": "arm_L",
+      "nameZh": "左袖與握槍手",
+      "group": "body",
+      "zIndex": 28,
+      "pivot": [
+        760.0,
+        650.0
+      ],
+      "meshCols": 10,
+      "meshRows": 14,
+      "src": "./characters/daji/parts/arm_L.png",
+      "bounds": {
+        "x": 691,
+        "y": 692,
+        "w": 315,
+        "h": 304
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "skirt_waist_armor",
+      "name": "skirt_waist_armor",
+      "nameZh": "腰甲",
+      "group": "body",
+      "zIndex": 29,
+      "pivot": [
+        520.0,
+        850.0
+      ],
+      "meshCols": 14,
+      "meshRows": 10,
+      "src": "./characters/daji/parts/skirt_waist_armor.png",
+      "bounds": {
+        "x": 271,
+        "y": 791,
+        "w": 499,
+        "h": 401
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "skirt_coat_hem",
+      "name": "Coat Hem",
+      "nameZh": "Coat Hem",
+      "group": "body",
+      "zIndex": 30,
+      "pivot": [
+        485,
+        1080
+      ],
+      "meshCols": 16,
+      "meshRows": 16,
+      "src": "./characters/daji/parts/skirt_coat_hem.png",
+      "bounds": {
+        "x": 40,
+        "y": 1083,
+        "w": 951,
+        "h": 528
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "shoulder_lace_pauldron_R",
+      "name": "shoulder_lace_pauldron_R",
+      "nameZh": "右肩甲",
+      "group": "body",
+      "zIndex": 31,
+      "pivot": [
+        280.0,
+        560.0
+      ],
+      "meshCols": 10,
+      "meshRows": 10,
+      "src": "./characters/daji/parts/shoulder_lace_pauldron_R.png",
+      "bounds": {
+        "x": 117,
+        "y": 531,
+        "w": 253,
+        "h": 229
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "shoulder_lace_pauldron_L",
+      "name": "shoulder_lace_pauldron_L",
+      "nameZh": "左肩甲",
+      "group": "body",
+      "zIndex": 32,
+      "pivot": [
+        740.0,
+        560.0
+      ],
+      "meshCols": 10,
+      "meshRows": 10,
+      "src": "./characters/daji/parts/shoulder_lace_pauldron_L.png",
+      "bounds": {
+        "x": 591,
+        "y": 466,
+        "w": 299,
+        "h": 304
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "collar_fur",
+      "name": "collar_fur",
+      "nameZh": "毛領",
+      "group": "body",
+      "zIndex": 33,
+      "pivot": [
+        485.0,
+        520.0
+      ],
+      "meshCols": 14,
+      "meshRows": 10,
+      "src": "./characters/daji/parts/collar_fur.png",
+      "bounds": {
+        "x": 170,
+        "y": 368,
+        "w": 640,
+        "h": 302
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "collar_scarf",
+      "name": "collar_scarf",
+      "nameZh": "圍巾",
+      "group": "body",
+      "zIndex": 34,
+      "pivot": [
+        485.0,
+        500.0
+      ],
+      "meshCols": 12,
+      "meshRows": 8,
+      "src": "./characters/daji/parts/collar_scarf.png",
+      "bounds": {
+        "x": 291,
+        "y": 411,
+        "w": 309,
+        "h": 189
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "strap_chest",
+      "name": "strap_chest",
+      "nameZh": "胸前斜帶",
+      "group": "accessory",
+      "zIndex": 35,
+      "pivot": [
+        450.0,
+        600.0
+      ],
+      "meshCols": 10,
+      "meshRows": 14,
+      "src": "./characters/daji/parts/strap_chest.png",
+      "bounds": {
+        "x": 231,
+        "y": 531,
+        "w": 419,
+        "h": 339
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "ribbon_pendant_chain",
+      "name": "ribbon_pendant_chain",
+      "nameZh": "玉墜鏈",
+      "group": "accessory",
+      "zIndex": 36,
+      "pivot": [
+        450.0,
+        540.0
+      ],
+      "meshCols": 8,
+      "meshRows": 8,
+      "src": "./characters/daji/parts/ribbon_pendant_chain.png",
+      "bounds": {
+        "x": 351,
+        "y": 511,
+        "w": 179,
+        "h": 119
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "brooch_jade",
+      "name": "brooch_jade",
+      "nameZh": "琥珀玉墜",
+      "group": "accessory",
+      "zIndex": 37,
+      "pivot": [
+        450.0,
+        600.0
+      ],
+      "meshCols": 8,
+      "meshRows": 10,
+      "src": "./characters/daji/parts/brooch_jade.png",
+      "bounds": {
+        "x": 381,
+        "y": 571,
+        "w": 139,
+        "h": 169
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "hair_side_R",
+      "name": "hair_side_R",
+      "nameZh": "右側髮",
+      "group": "hair",
+      "zIndex": 38,
+      "pivot": [
+        300.0,
+        260.0
+      ],
+      "meshCols": 10,
+      "meshRows": 14,
+      "src": "./characters/daji/parts/hair_side_R.png",
+      "bounds": {
+        "x": 116,
+        "y": 196,
+        "w": 244,
+        "h": 261
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "hair_side_L",
+      "name": "hair_side_L",
+      "nameZh": "左側髮",
+      "group": "hair",
+      "zIndex": 39,
+      "pivot": [
+        650.0,
+        260.0
+      ],
+      "meshCols": 10,
+      "meshRows": 14,
+      "src": "./characters/daji/parts/hair_side_L.png",
+      "bounds": {
+        "x": 556,
+        "y": 196,
+        "w": 234,
+        "h": 261
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "hair_bangs",
+      "name": "hair_bangs",
+      "nameZh": "瀏海",
+      "group": "hair",
+      "zIndex": 40,
+      "pivot": [
+        485.0,
+        180.0
+      ],
+      "meshCols": 14,
+      "meshRows": 10,
+      "src": "./characters/daji/parts/hair_bangs.png",
+      "bounds": {
+        "x": 271,
+        "y": 112,
+        "w": 379,
+        "h": 198
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "ahoge",
+      "name": "ahoge",
+      "nameZh": "髮髻",
+      "group": "hair",
+      "zIndex": 41,
+      "pivot": [
+        485.0,
+        120.0
+      ],
+      "meshCols": 10,
+      "meshRows": 8,
+      "src": "./characters/daji/parts/ahoge.png",
+      "bounds": {
+        "x": 298,
+        "y": 0,
+        "w": 327,
+        "h": 205
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "headdress_ornament",
+      "name": "headdress_ornament",
+      "nameZh": "額飾",
+      "group": "head",
+      "zIndex": 42,
+      "pivot": [
+        485.0,
+        220.0
+      ],
+      "meshCols": 8,
+      "meshRows": 6,
+      "src": "./characters/daji/parts/headdress_ornament.png",
+      "bounds": {
+        "x": 386,
+        "y": 179,
+        "w": 159,
+        "h": 86
+      },
+      "visible": true,
+      "opacity": 1
+    }
+  ]
 }
