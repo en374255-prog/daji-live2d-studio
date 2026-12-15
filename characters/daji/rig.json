@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "modelName": "妲己 Daji · 雪原戰士 v6 重畫",
-  "version": "2.0.0",
+  "modelName": "妲己 Daji · 雪原戰士 v7 重畫",
+  "version": "2.1.0",
   "canvasWidth": 1220,
   "canvasHeight": 1184,
   "headPivot": [
@@ -801,6 +801,138 @@
         "h": 153
       },
       "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "jade_plain",
+      "name": "jade_plain",
+      "nameZh": "玉墜·素面",
+      "group": "accessory",
+      "zIndex": 34,
+      "pivot": [
+        442,
+        636
+      ],
+      "meshCols": 12,
+      "meshRows": 12,
+      "src": "./characters/daji/parts/jade_plain.webp",
+      "bounds": {
+        "x": 398,
+        "y": 558,
+        "w": 88,
+        "h": 157
+      },
+      "visible": false,
+      "opacity": 1
+    },
+    {
+      "id": "jade_fox",
+      "name": "jade_fox",
+      "nameZh": "玉墜·狐狸",
+      "group": "accessory",
+      "zIndex": 34,
+      "pivot": [
+        442,
+        636
+      ],
+      "meshCols": 12,
+      "meshRows": 12,
+      "src": "./characters/daji/parts/jade_fox.webp",
+      "bounds": {
+        "x": 398,
+        "y": 558,
+        "w": 88,
+        "h": 157
+      },
+      "visible": false,
+      "opacity": 1
+    },
+    {
+      "id": "jade_cloud",
+      "name": "jade_cloud",
+      "nameZh": "玉墜·雲紋",
+      "group": "accessory",
+      "zIndex": 34,
+      "pivot": [
+        442,
+        636
+      ],
+      "meshCols": 12,
+      "meshRows": 12,
+      "src": "./characters/daji/parts/jade_cloud.webp",
+      "bounds": {
+        "x": 398,
+        "y": 558,
+        "w": 88,
+        "h": 157
+      },
+      "visible": false,
+      "opacity": 1
+    },
+    {
+      "id": "jade_snow",
+      "name": "jade_snow",
+      "nameZh": "玉墜·雪花",
+      "group": "accessory",
+      "zIndex": 34,
+      "pivot": [
+        442,
+        636
+      ],
+      "meshCols": 12,
+      "meshRows": 12,
+      "src": "./characters/daji/parts/jade_snow.webp",
+      "bounds": {
+        "x": 398,
+        "y": 558,
+        "w": 88,
+        "h": 157
+      },
+      "visible": false,
+      "opacity": 1
+    },
+    {
+      "id": "jade_crack",
+      "name": "jade_crack",
+      "nameZh": "玉墜·裂紋",
+      "group": "accessory",
+      "zIndex": 34,
+      "pivot": [
+        442,
+        636
+      ],
+      "meshCols": 12,
+      "meshRows": 12,
+      "src": "./characters/daji/parts/jade_crack.webp",
+      "bounds": {
+        "x": 398,
+        "y": 558,
+        "w": 88,
+        "h": 157
+      },
+      "visible": false,
+      "opacity": 1
+    },
+    {
+      "id": "jade_taiji",
+      "name": "jade_taiji",
+      "nameZh": "玉墜·太極",
+      "group": "accessory",
+      "zIndex": 34,
+      "pivot": [
+        442,
+        636
+      ],
+      "meshCols": 12,
+      "meshRows": 12,
+      "src": "./characters/daji/parts/jade_taiji.webp",
+      "bounds": {
+        "x": 398,
+        "y": 558,
+        "w": 88,
+        "h": 157
+      },
+      "visible": false,
       "opacity": 1
     },
     {
