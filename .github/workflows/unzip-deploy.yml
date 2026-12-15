@@ -15,7 +15,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Unzip bundle to repo root
         run: |
-          unzip -o daji-live2d-deploy.zip
+          for z in daji-live2d-deploy.zip daji-v6-update.zip; do test -f $z && unzip -o $z || true; done
           ls -la
       - name: Commit extracted files
         run: |
